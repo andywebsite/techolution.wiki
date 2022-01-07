@@ -1,1 +1,1 @@
-Welcome to the techolution wiki!
+Welcome to the Techolution wiki!
